@@ -10,14 +10,27 @@ class CurrencyConverterMaterialPage extends StatelessWidget{
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
           Text("0",
-          style:TextStyle(color: Colors.black,
-              backgroundColor:Colors.white70,
-          fontWeight:FontWeight.bold
-          )
+          style:TextStyle(
+            fontSize: 30,
+            fontWeight: FontWeight.bold,
+          ),
+          ),
+          TextField(
+          style: TextStyle(
+            color:Colors.black,
+          ),
+            decoration: InputDecoration(
+              hintText: "Enter the amount in USD",
+              hintStyle: TextStyle(
+                color:Colors.black45,
+              )
+
+            ),
           )
         ],
       ),
       ),
+      backgroundColor: Colors.white,
     );
 
   }
