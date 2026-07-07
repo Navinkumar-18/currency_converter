@@ -13,6 +13,11 @@ class _MaterialPageState extends State{
    double result=0;
    final TextEditingController txt=TextEditingController();
  @override
+  void dispose() {
+    txt.dispose();
+    super.dispose();
+  }
+ @override
  Widget build(BuildContext context) {
 
    final border=OutlineInputBorder(
@@ -32,6 +37,7 @@ class _MaterialPageState extends State{
        title:Text("Currency Converter"),
        centerTitle: true,
      ),
+     backgroundColor: Colors.blueGrey,
      body: Center(
        child:Padding(
          padding: const EdgeInsets.all(10),
@@ -72,7 +78,7 @@ class _MaterialPageState extends State{
              ElevatedButton(
                  onPressed: (){
                    setState(() {
-                     result=double.parse(txt.text)*95;
+                     result=double.parse(txt.text)*95.37;
                    });
 
 
@@ -106,7 +112,7 @@ class _MaterialPageState extends State{
          ),
        ),
      ),
-     backgroundColor: Colors.blueGrey,
+     
    );
 
  }
